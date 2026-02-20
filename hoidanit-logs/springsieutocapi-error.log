@@ -1,0 +1,1 @@
+2026-01-12T15:32:40.774+07:00 ERROR 9380 --- [springsieutocapi] [http-nio-8888-exec-7] v.h.s.controller.AuthController          : hello world with username = tuan4@gmail.com and password = 1111 
